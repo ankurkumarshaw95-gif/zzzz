@@ -1,0 +1,125 @@
+<div class="bg">
+  <div class="flowers floating">🌸</div>
+  <div class="flowers floating delay1">🌷</div>
+  <div class="flowers floating delay2">🌼</div>
+  <div class="flowers floating delay3">🌺</div>
+
+  <div class="card">
+    <div class="top-flowers">💐🌸💖🌸💐</div>
+
+    <h1>Happy Birthday 🎂</h1>
+    <h2 class="name">[Their Name] 💕</h2>
+
+    <p>
+      Today is all about you ✨  
+      and I hope it’s filled with smiles 😊,  
+      cake 🍰, and sweet little moments 💗
+    </p>
+
+    <p>
+      You deserve all the happiness  
+      not just today, but always 🌷💫
+    </p>
+
+    <div class="emoji-row">🧁💖🎀✨🌸</div>
+
+    <p class="from">
+      — from someone who really wanted  
+      to make you smile today 💌
+    </p>
+  </div>
+</div>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500&display=swap');
+
+.bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffd6e8, #e6d9ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 45px 30px;
+  border-radius: 30px;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  z-index: 2;
+}
+
+.top-flowers {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  color: #ff6fae;
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+.name {
+  font-family: 'Pacifico', cursive;
+  color: #a77bff;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+p {
+  font-family: 'Poppins', sans-serif;
+  color: #555;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin: 15px 0;
+}
+
+.emoji-row {
+  font-size: 1.6rem;
+  margin: 20px 0;
+}
+
+.from {
+  font-size: 0.95rem;
+  color: #888;
+  font-style: italic;
+  margin-top: 25px;
+}
+
+/* Floating flowers */
+.flowers {
+  position: absolute;
+  font-size: 2.2rem;
+  opacity: 0.7;
+}
+
+.floating {
+  animation: floatUp 12s infinite ease-in-out;
+  bottom: -50px;
+}
+
+.delay1 { left: 10%; animation-delay: 2s; }
+.delay2 { left: 45%; animation-delay: 5s; }
+.delay3 { left: 75%; animation-delay: 8s; }
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
